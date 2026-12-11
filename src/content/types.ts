@@ -48,7 +48,13 @@ export interface Person {
   /** Verbatim (EN) from the report; VI is a working translation flagged for approval. */
   quote?: L;
   photo?: string;
+  /** Report page where the person or their project appears. */
   src: number;
+  /**
+   * DEMO ONLY. When set, the quote does not come from the report: it was copied verbatim from the
+   * published interview at `url`. Needs the speaker's permission (or a fresh interview) before launch.
+   */
+  ext?: { pub: string; date: string; url: string };
 }
 
 export interface World {

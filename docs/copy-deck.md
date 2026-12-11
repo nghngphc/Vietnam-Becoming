@@ -30,6 +30,9 @@ All campaign copy and the Vietnamese transcreation are proposals subject to Brit
 | page | p. | tr. |
 | source | Source: report | Nguồn: báo cáo |
 | translated |  | Bản dịch từ nguyên văn tiếng Anh trong báo cáo |
+| demoTag | Demo placeholder · not from the annual report | Nội dung tạm cho demo · không lấy từ báo cáo thường niên |
+| demoQuote | Demo only · quoted from | Chỉ dùng cho demo · trích từ |
+| translatedExt |  | Bản dịch tạm từ nguyên văn tiếng Anh đã đăng |
 | noQuote | No direct quote in the report | Báo cáo không có trích dẫn trực tiếp |
 | dotUnit | 1 dot = | 1 chấm = |
 | finaleA | The future is not one big thing waiting to happen. | Tương lai không phải là một điều lớn lao đang chờ xảy ra. |
@@ -128,7 +131,15 @@ All campaign copy and the Vietnamese transcreation are proposals subject to Brit
 | E · Cathie Boyd — quote | UK audiences were introduced to Quoc Trung’s brilliant music and were given a cultural context to Viet Nam, introducing not only Ha Noi but the beautiful Highlands and the ethnic Hmong singers. | Khán giả Anh được giới thiệu âm nhạc xuất sắc của Quốc Trung cùng bối cảnh văn hoá Việt Nam — không chỉ Hà Nội mà cả vùng cao tươi đẹp và những giọng ca người H’Mông. |
 | E · Lola Lely — role | Founder, Wax Atelier, UK — on collaborating with Ha Noi-based Kilomet109 | Nhà sáng lập Wax Atelier, Vương quốc Anh — về hợp tác với Kilomet109 tại Hà Nội |
 | E · Lola Lely — quote | By focusing on sustainable, local tree-derived materials like wax, resins, and dyes, the project emphasises the importance of environmentally conscious design, which will continue to shape future work within these creative communities. | Bằng việc tập trung vào các vật liệu bền vững có nguồn gốc từ cây bản địa như sáp, nhựa và thuốc nhuộm, dự án nhấn mạnh tầm quan trọng của thiết kế có ý thức về môi trường — điều sẽ tiếp tục định hình công việc sắp tới của các cộng đồng sáng tạo này. |
-| E · Quoc Trung · Đàn Đó · Quyen Thien Dac · Kilomet109 · Lưu Chữ — role | The Vietnamese artists, makers and archivists named in the report as leading this work. The report carries no direct testimony from them — an interview gap to close before launch. | Những nghệ sĩ, nhà sáng tạo và người làm lưu trữ Việt Nam được báo cáo nêu tên là người dẫn dắt các dự án này. Báo cáo chưa có lời chia sẻ trực tiếp của họ — cần phỏng vấn bổ sung trước khi ra mắt. |
+| E · Thao Vu — role | Founder and designer, Kilomet109, Ha Noi | Nhà sáng lập và nhà thiết kế, Kilomet109, Hà Nội |
+| E · Thao Vu — quote | In each step, we use traditional tools and follow age-old methods. We plant everything ourselves: hemp, cotton, indigo. | Ở mỗi công đoạn, chúng tôi dùng công cụ truyền thống và làm theo những phương pháp lâu đời. Chúng tôi tự trồng mọi thứ: lanh, bông, chàm. |
+| E · Lê Quốc Huy — role | Graphic designer and founder, Lưu Chữ typography collective — on documenting old shop signage | Nhà thiết kế đồ hoạ, người sáng lập nhóm Lưu Chữ — về việc ghi lại những biển hiệu cũ |
+| E · Lê Quốc Huy — quote | The sign writers and the families knew the story behind these signs, how they were created. These stories made it easier to understand, connecting with what we saw in books too. | Những người kẻ biển và các gia đình biết câu chuyện phía sau những tấm biển này, biết chúng được làm ra thế nào. Những câu chuyện ấy giúp chúng tôi dễ hiểu hơn, và kết nối với cả những gì chúng tôi thấy trong sách. |
+| E · Nguyen Duc Minh — role | Musician and instrument maker, Đàn Đó, Ha Noi | Nhạc sĩ, người chế tác nhạc cụ, nhóm Đàn Đó, Hà Nội |
+| E · Nguyen Duc Minh — quote | It might be simple bamboo, but adopting an artistic perspective brings out the captivating life within it. | Có thể chỉ là cây tre giản dị, nhưng khi nhìn bằng con mắt nghệ thuật, sức sống cuốn hút bên trong nó sẽ hiện ra. |
+| E · Quyen Thien Dac — role | Jazz saxophonist — on playing with Đàn Đó | Nghệ sĩ saxophone jazz — về việc chơi nhạc cùng Đàn Đó |
+| E · Quyen Thien Dac — quote | As a Vietnamese, I love to play jazz music in the Vietnamese style and language. My wish is to create a Vietnamese jazz genre. | Là người Việt Nam, tôi thích chơi nhạc jazz theo phong cách và ngôn ngữ Việt Nam. Mong muốn của tôi là tạo nên một dòng jazz Việt Nam. |
+| E · Quoc Trung — role | Composer and producer who performed at Sonica Glasgow. No published quote from him could be retrieved for this demo — an interview gap to close before launch. | Nhạc sĩ, nhà sản xuất âm nhạc đã biểu diễn tại Sonica Glasgow. Chưa tìm được trích dẫn đã công bố của anh cho bản demo này — cần phỏng vấn bổ sung trước khi ra mắt. |
 | F · Becoming | We’re becoming a Vietnam where tradition is a material to make with — not only a memory to keep. | Chúng ta đang trở thành một Việt Nam nơi truyền thống là chất liệu để sáng tạo — chứ không chỉ là ký ức để gìn giữ. |
 | Card · Pledge | By 2030, I want to live in a Vietnam where heritage is not something we simply inherit, but something we continue to create. | Đến năm 2030, tôi muốn sống trong một Việt Nam nơi di sản không chỉ để thừa hưởng, mà để tiếp tục sáng tạo. |
 | Card · Fact | Already happening: five classic Vietnamese films screened at 42 events across the UK in 2024–25. | Đang diễn ra: năm bộ phim kinh điển Việt Nam được trình chiếu tại 42 sự kiện trên khắp nước Anh trong năm 2024–25. |

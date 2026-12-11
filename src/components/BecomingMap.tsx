@@ -52,7 +52,7 @@ export function BecomingMap() {
 
   const selected = sel ? placeById[sel] : null;
   const selProjects = sel ? inWorld(sel, filter) : [];
-  const accent = filter ? onDark(worldById[filter]) : '#FFD23F';
+  const accent = filter ? onDark(worldById[filter]) : '#FEEB00';
 
   return (
     <Page title={t(ui.map)} lead={t(ui.mapLead)} current="map" className="dark">

@@ -1,14 +1,16 @@
 /*
  * VIETNAM, BECOMING 2030 — design tokens and styles.
  *
- * TEMPORARY TOKENS. British Council brand guidelines were not supplied, so colours are sampled
- * from the 2024–25 annual report and typefaces are open-source stand-ins with full Vietnamese
- * support. Replace the values in :root with approved brand assets before production.
+ * TEMPORARY TOKENS. Colours follow the British Council web palette (indigo on white with bright
+ * accents). britishcouncil.org could not be reached from the build environment, so the hex values
+ * are best-recollection approximations, NOT measured from the live CSS: confirm against the site or
+ * the brand guidelines. World 6 keeps the purple sampled from the annual report. Typefaces are
+ * open-source stand-ins with full Vietnamese support.
  */
 :root {
-  /* colour — sampled from the report, not official */
-  --indigo: #1c1648;
-  --paper: #fff6ea;
+  /* colour — British Council web palette, approximate; see note above */
+  --indigo: #23085a;
+  --paper: #ffffff;
   --white: #ffffff;
   /* type — stand-ins for British Council Sans */
   --display: 'Bricolage Grotesque Variable', 'Be Vietnam Pro', system-ui, sans-serif;
@@ -21,7 +23,7 @@
   /* live theme — set per screen */
   --bg: var(--indigo);
   --ink: var(--white);
-  --accent: #ffd23f;
+  --accent: #feeb00;
   --on-accent: var(--indigo);
   --pad: clamp(20px, 6vw, 96px);
 }
@@ -238,7 +240,7 @@ hr { border: 0; border-top: 1px solid currentColor; opacity: 0.25; width: 100%; 
 .exhibit-qr { position: absolute; right: 28px; bottom: 28px; display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; background: var(--white); color: var(--indigo); border-radius: var(--corner); font-weight: 700; font-size: 0.9rem; max-width: 280px; }
 .qr { display: block; border-radius: 6px; flex-shrink: 0; }
 
-.menu { position: absolute; inset: 0; background: var(--indigo); color: var(--white); padding: calc(env(safe-area-inset-top) + 16px) var(--pad) 24px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; animation: wipe-down 0.5s var(--wipe) both; user-select: none; --ink: #fff; --bg: var(--indigo); --accent: #ffd23f; }
+.menu { position: absolute; inset: 0; background: var(--indigo); color: var(--white); padding: calc(env(safe-area-inset-top) + 16px) var(--pad) 24px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; animation: wipe-down 0.5s var(--wipe) both; user-select: none; --ink: #fff; --bg: var(--indigo); --accent: #feeb00; }
 .menu-head { display: flex; justify-content: space-between; align-items: center; }
 .menu-list { display: grid; gap: 2px; }
 .menu-list button { display: flex; align-items: center; gap: 14px; text-align: left; padding: 12px 0; font-family: var(--display); font-weight: 800; font-size: clamp(1.15rem, 3.4vw, 1.9rem); line-height: 1.1; border-bottom: 1px solid rgba(255, 255, 255, 0.16); }
@@ -252,7 +254,7 @@ hr { border: 0; border-top: 1px solid currentColor; opacity: 0.25; width: 100%; 
 
 /* ───────── secondary pages */
 .page { min-height: 100%; background: var(--bg); color: var(--ink); padding: calc(env(safe-area-inset-top) + 10px) clamp(14px, 4vw, 48px) 64px; }
-.page.dark { --bg: var(--indigo); --ink: #fff; --accent: #ffd23f; --on-accent: var(--indigo); }
+.page.dark { --bg: var(--indigo); --ink: #fff; --accent: #feeb00; --on-accent: var(--indigo); }
 .page.paper { --bg: var(--paper); --ink: var(--indigo); --accent: var(--indigo); --on-accent: #fff; }
 .page .topbar { flex-wrap: wrap; margin-bottom: clamp(20px, 5vh, 48px); }
 .page-nav { display: flex; gap: 4px 18px; flex-wrap: wrap; justify-content: center; }
@@ -327,10 +329,10 @@ hr { border: 0; border-top: 1px solid currentColor; opacity: 0.25; width: 100%; 
 .ev-outcome { background: var(--indigo); color: #fff; border-color: var(--indigo); }
 .ev-output { background: #e3defa; }
 .ev-ambition, .ev-vision { border-style: dashed; }
-.ev-gap { background: #ffd23f; border-color: #ffd23f; color: var(--indigo); }
+.ev-gap { background: #feeb00; border-color: #feeb00; color: var(--indigo); }
 
 /* collective */
-.collective { min-height: 100%; display: flex; flex-direction: column; gap: clamp(14px, 3vh, 32px); padding: calc(env(safe-area-inset-top) + 14px) clamp(16px, 4vw, 56px) 28px; background: var(--indigo); color: #fff; --ink: #fff; --bg: var(--indigo); --accent: #ffd23f; --on-accent: var(--indigo); }
+.collective { min-height: 100%; display: flex; flex-direction: column; gap: clamp(14px, 3vh, 32px); padding: calc(env(safe-area-inset-top) + 14px) clamp(16px, 4vw, 56px) 28px; background: var(--indigo); color: #fff; --ink: #fff; --bg: var(--indigo); --accent: #feeb00; --on-accent: var(--indigo); }
 .collective-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px 30px; }
 .collective .big-number { font-size: clamp(3rem, 10vw, 7rem); color: var(--accent); }
 .columns { flex: 1; min-height: 240px; display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(6px, 1.5vw, 20px); align-items: end; }
@@ -397,3 +399,5 @@ html[data-mode='exhibition'] { font-size: clamp(18px, 1.2vmax, 42px); }
   transition-duration: 0.001ms !important; scroll-behavior: auto !important;
 }
 [data-motion='off'] .k-word { font-weight: 800; }
+
+.ext-src { font-size: 0.78rem; font-weight: 700; color: inherit; text-decoration: underline; text-underline-offset: 3px; }

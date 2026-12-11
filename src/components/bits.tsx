@@ -93,7 +93,7 @@ export function SourceTag({ pages, evidence }: { pages: number[] | number; evide
 export function Photo({ id, caption, className = '' }: { id: string; caption?: string; className?: string }) {
   return (
     <figure className={`photo ${className}`}>
-      <img src={`${import.meta.env.BASE_URL}media/${id}.jpg`} alt={caption ?? ''} loading="lazy" decoding="async" />
+      <img src={(window as unknown as { __MEDIA?: Record<string, string> }).__MEDIA?.[id] ?? `${import.meta.env.BASE_URL}media/${id}.jpg`} alt={caption ?? ''} loading="lazy" decoding="async" />
       {caption && <figcaption>{caption}</figcaption>}
     </figure>
   );
@@ -124,7 +124,7 @@ export function Deck<T>({ items, render, auto, label }: { items: T[]; render: (i
   );
 }
 
-export function Qr({ url, size = 120, dark = '#1C1648', light = '#FFFFFF' }: { url: string; size?: number; dark?: string; light?: string }) {
+export function Qr({ url, size = 120, dark = '#23085A', light = '#FFFFFF' }: { url: string; size?: number; dark?: string; light?: string }) {
   const path = useMemo(() => {
     const qr = qrcode(0, 'M'); qr.addData(url); qr.make();
     const n = qr.getModuleCount();

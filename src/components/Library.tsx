@@ -35,7 +35,7 @@ export function Library() {
         { key: 'org', title: t(strandNames.org), color: '#888', items: list.filter((p) => p.worlds.length === 0) },
       ];
     }
-    return (Object.keys(strandNames) as (keyof typeof strandNames)[]).map((s) => ({ key: s, title: t(strandNames[s]), color: '#1C1648', items: list.filter((p) => p.strand === s) }));
+    return (Object.keys(strandNames) as (keyof typeof strandNames)[]).map((s) => ({ key: s, title: t(strandNames[s]), color: '#23085A', items: list.filter((p) => p.strand === s) }));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, group, lang]);
 

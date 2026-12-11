@@ -14,8 +14,8 @@ export const worlds: World[] = [
   {
     id: 'heritage',
     n: 1,
-    color: '#F37021',
-    ink: '#1C1648',
+    color: '#FF8200',
+    ink: '#23085A',
     title: { en: 'A world where heritage has a future', vi: 'Nơi di sản có tương lai' },
     short: { en: 'Heritage has a future', vi: 'Di sản có tương lai' },
     imagine: {
@@ -127,12 +127,52 @@ export const worlds: World[] = [
         src: 13,
       },
       {
-        name: 'Quoc Trung · Đàn Đó · Quyen Thien Dac · Kilomet109 · Lưu Chữ',
-        role: {
-          en: 'The Vietnamese artists, makers and archivists named in the report as leading this work. The report carries no direct testimony from them — an interview gap to close before launch.',
-          vi: 'Những nghệ sĩ, nhà sáng tạo và người làm lưu trữ Việt Nam được báo cáo nêu tên là người dẫn dắt các dự án này. Báo cáo chưa có lời chia sẻ trực tiếp của họ — cần phỏng vấn bổ sung trước khi ra mắt.',
+        name: 'Thao Vu',
+        role: { en: 'Founder and designer, Kilomet109, Ha Noi', vi: 'Nhà sáng lập và nhà thiết kế, Kilomet109, Hà Nội' },
+        quote: {
+          en: 'In each step, we use traditional tools and follow age-old methods. We plant everything ourselves: hemp, cotton, indigo.',
+          vi: 'Ở mỗi công đoạn, chúng tôi dùng công cụ truyền thống và làm theo những phương pháp lâu đời. Chúng tôi tự trồng mọi thứ: lanh, bông, chàm.',
+        },
+        src: 13,
+        ext: { pub: 'The Slowdown', date: '21 Nov 2020', url: 'https://www.slowdown.media/article/how-kilomet-is-preserving-vietnam-rich-fashion-and-textile-heritage' },
+      },
+      {
+        name: 'Lê Quốc Huy',
+        role: { en: 'Graphic designer and founder, Lưu Chữ typography collective — on documenting old shop signage', vi: 'Nhà thiết kế đồ hoạ, người sáng lập nhóm Lưu Chữ — về việc ghi lại những biển hiệu cũ' },
+        quote: {
+          en: 'The sign writers and the families knew the story behind these signs, how they were created. These stories made it easier to understand, connecting with what we saw in books too.',
+          vi: 'Những người kẻ biển và các gia đình biết câu chuyện phía sau những tấm biển này, biết chúng được làm ra thế nào. Những câu chuyện ấy giúp chúng tôi dễ hiểu hơn, và kết nối với cả những gì chúng tôi thấy trong sách.',
         },
         src: 16,
+        ext: { pub: 'Disegno Journal', date: '16 Dec 2024', url: 'https://disegnojournal.com/newsfeed/the-past-is-the-future-vietnamese-typography' },
+      },
+      {
+        name: 'Nguyen Duc Minh',
+        role: { en: 'Musician and instrument maker, Đàn Đó, Ha Noi', vi: 'Nhạc sĩ, người chế tác nhạc cụ, nhóm Đàn Đó, Hà Nội' },
+        quote: {
+          en: 'It might be simple bamboo, but adopting an artistic perspective brings out the captivating life within it.',
+          vi: 'Có thể chỉ là cây tre giản dị, nhưng khi nhìn bằng con mắt nghệ thuật, sức sống cuốn hút bên trong nó sẽ hiện ra.',
+        },
+        src: 16,
+        ext: { pub: 'VOV World', date: '19 Jan 2024', url: 'https://vovworld.vn/sunday-show/dan-do-when-a-single-bamboo-tube-plays-a-whole-symphony-2104798.vov5' },
+      },
+      {
+        name: 'Quyen Thien Dac',
+        role: { en: 'Jazz saxophonist — on playing with Đàn Đó', vi: 'Nghệ sĩ saxophone jazz — về việc chơi nhạc cùng Đàn Đó' },
+        quote: {
+          en: 'As a Vietnamese, I love to play jazz music in the Vietnamese style and language. My wish is to create a Vietnamese jazz genre.',
+          vi: 'Là người Việt Nam, tôi thích chơi nhạc jazz theo phong cách và ngôn ngữ Việt Nam. Mong muốn của tôi là tạo nên một dòng jazz Việt Nam.',
+        },
+        src: 16,
+        ext: { pub: 'VOV World', date: '19 Jan 2024', url: 'https://vovworld.vn/sunday-show/dan-do-when-a-single-bamboo-tube-plays-a-whole-symphony-2104798.vov5' },
+      },
+      {
+        name: 'Quoc Trung',
+        role: {
+          en: 'Composer and producer who performed at Sonica Glasgow. No published quote from him could be retrieved for this demo — an interview gap to close before launch.',
+          vi: 'Nhạc sĩ, nhà sản xuất âm nhạc đã biểu diễn tại Sonica Glasgow. Chưa tìm được trích dẫn đã công bố của anh cho bản demo này — cần phỏng vấn bổ sung trước khi ra mắt.',
+        },
+        src: 12,
       },
     ],
     becoming: {
@@ -161,8 +201,8 @@ export const worlds: World[] = [
   {
     id: 'together',
     n: 2,
-    color: '#D4007A',
-    ink: '#FFFFFF',
+    color: '#FF00C8',
+    ink: '#23085A',
     title: { en: 'A world where cultures create together', vi: 'Nơi các nền văn hoá cùng sáng tạo' },
     short: { en: 'Cultures create together', vi: 'Văn hoá cùng sáng tạo' },
     imagine: {
@@ -302,8 +342,8 @@ export const worlds: World[] = [
   {
     id: 'postcode',
     n: 3,
-    color: '#FFD23F',
-    ink: '#1C1648',
+    color: '#FEEB00',
+    ink: '#23085A',
     title: { en: 'A world where talent has no postcode', vi: 'Nơi tài năng không phụ thuộc nơi bạn sinh ra' },
     short: { en: 'Talent has no postcode', vi: 'Tài năng không cần địa chỉ' },
     imagine: {
@@ -449,8 +489,8 @@ export const worlds: World[] = [
   {
     id: 'delta',
     n: 4,
-    color: '#2DC46B',
-    ink: '#12243A',
+    color: '#5DEB4B',
+    ink: '#23085A',
     title: { en: 'A world where the young lead on climate', vi: 'Nơi người trẻ dẫn đầu trước biến đổi khí hậu' },
     short: { en: 'The young lead on climate', vi: 'Người trẻ dẫn đầu về khí hậu' },
     imagine: {
@@ -606,8 +646,8 @@ export const worlds: World[] = [
   {
     id: 'learn',
     n: 5,
-    color: '#2BB5F0',
-    ink: '#12243A',
+    color: '#00DCFF',
+    ink: '#23085A',
     title: { en: 'A world where the world comes to learn', vi: 'Nơi thế giới tìm đến để học' },
     short: { en: 'The world comes to learn', vi: 'Thế giới tìm đến để học' },
     imagine: {

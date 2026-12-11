@@ -7,8 +7,8 @@ import { Counter, Deck, DotField, Kinetic, Photo, Qr, Ring, SourceTag } from './
 import { Menu, TopBar } from './Chrome';
 import { WorldCanvas } from './WorldCanvas';
 
-export const DARK = '#1C1648';
-export const PAPER = '#FFF6EA';
+export const DARK = '#23085A';
+export const PAPER = '#FFFFFF';
 /** accent tints that stay legible on the dark ground */
 export const onDark = (w: World) => ({ together: '#FF6FBE', discovery: '#C3A6FF' } as Record<string, string>)[w.id] ?? w.color;
 export const PALETTE = worlds.map(onDark);
@@ -38,7 +38,7 @@ export function buildSteps(onlyWorld: string | null): Step[] {
 function theme(step: Step): CSSProperties {
   const w = step.world;
   let v: Record<string, string>;
-  if (!w) v = { '--bg': DARK, '--ink': '#FFFFFF', '--accent': '#FFD23F', '--on-accent': DARK };
+  if (!w) v = { '--bg': DARK, '--ink': '#FFFFFF', '--accent': '#FEEB00', '--on-accent': DARK };
   else if (step.kind === 'imagine' || step.kind === 'numbers') v = { '--bg': DARK, '--ink': '#FFFFFF', '--accent': onDark(w), '--on-accent': DARK };
   else if (step.kind === 'vision' || step.kind === 'becoming') v = { '--bg': w.color, '--ink': w.ink, '--accent': w.ink, '--on-accent': w.color };
   else v = { '--bg': PAPER, '--ink': DARK, '--accent': w.color, '--on-accent': w.ink };
@@ -91,7 +91,7 @@ function ScreenBody({ step, auto }: { step: Step; auto: boolean }) {
     case 'proposition':
       return (
         <>
-          <WorldCanvas kind="discovery" color="#FFD23F" opacity={0.35} />
+          <WorldCanvas kind="discovery" color="#FEEB00" opacity={0.35} />
           <div className="body center">
             <Kinetic text={t(ui.proposition)} className="display lg" />
             <p className="lede rise" style={{ '--d': '800ms' } as CSSProperties}>{t(ui.propositionSub)}</p>
@@ -197,12 +197,17 @@ function ScreenBody({ step, auto }: { step: Step; auto: boolean }) {
               <article className={`person ${p.quote ? 'has-quote' : 'profile'}`}>
                 {p.photo && <Photo id={p.photo} className="portrait reveal" caption={undefined} />}
                 <div>
+                  {p.ext && <p className="tag solid demo-tag">{t(ui.demoTag)}</p>}
                   {p.quote ? <blockquote><p>{t(p.quote)}</p></blockquote> : <p className="tag solid">{t(ui.noQuote)}</p>}
                   <h2>{p.name}</h2>
                   <p className="role">{t(p.role)}</p>
                   <div className="story-foot">
-                    <SourceTag pages={p.src} />
-                    {p.quote && t(ui.translated) && <span className="tiny muted">{t(ui.translated)}</span>}
+                    {p.ext ? (
+                      <a className="ext-src" href={p.ext.url} target="_blank" rel="noreferrer noopener" onClick={(e) => e.stopPropagation()}>
+                        {t(ui.demoQuote)} {p.ext.pub}, {p.ext.date} ↗
+                      </a>
+                    ) : <SourceTag pages={p.src} />}
+                    {p.quote && t(p.ext ? ui.translatedExt : ui.translated) && <span className="tiny muted">{t(p.ext ? ui.translatedExt : ui.translated)}</span>}
                   </div>
                 </div>
               </article>

@@ -56,3 +56,12 @@ Vite, React 18+, TypeScript, plain CSS with custom properties, Canvas 2D and SVG
 - **The map is a constellation of points, not a cartographic map.** No borders are drawn. A production base map of Viet Nam must be an officially compliant one.
 - **Not yet tested** on physical devices, with screen readers, or against a formal WCAG audit.
 - See `docs/01-strategy.md` §6 for content gaps (missing voices, name diacritics, quote translations, image rights).
+
+## Demo export
+
+`npm run demo` writes `demo/vietnam-becoming-2030-demo.html`: the whole experience (code, fonts, photos) in one file that opens straight from disk, offline. `npm run build` still writes the multi-file site to `dist/` for a static host.
+
+### Demo-only content — remove or clear before any public use
+
+- **External quotes.** Four people cards in World 1 (Thao Vu, Lê Quốc Huy, Nguyen Duc Minh, Quyen Thien Dac) carry quotes copied verbatim from published interviews (The Slowdown, Disegno Journal, VOV World), not from the annual report. Each is tagged "Demo placeholder" on screen and links to its source; in the data they are the `Person` entries with an `ext` field. They were said in other contexts and need the speaker's permission, or replacing with fresh interviews. No published quote could be retrieved for Quoc Trung.
+- **Colours.** The palette follows the British Council web look (indigo on white, bright accents), but britishcouncil.org could not be reached from the build environment, so the hex values in `src/styles.css`, `src/content/worlds.ts` and `src/components/Journey.tsx` are approximations to confirm against the live site or brand guidelines.

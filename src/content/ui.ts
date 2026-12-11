@@ -30,6 +30,9 @@ export const ui = {
   page: { en: 'p.', vi: 'tr.' },
   source: { en: 'Source: report', vi: 'Nguồn: báo cáo' },
   translated: { en: '', vi: 'Bản dịch từ nguyên văn tiếng Anh trong báo cáo' },
+  demoTag: { en: 'Demo placeholder · not from the annual report', vi: 'Nội dung tạm cho demo · không lấy từ báo cáo thường niên' },
+  demoQuote: { en: 'Demo only · quoted from', vi: 'Chỉ dùng cho demo · trích từ' },
+  translatedExt: { en: '', vi: 'Bản dịch tạm từ nguyên văn tiếng Anh đã đăng' },
   noQuote: { en: 'No direct quote in the report', vi: 'Báo cáo không có trích dẫn trực tiếp' },
   dotUnit: { en: '1 dot =', vi: '1 chấm =' },
   finaleA: {

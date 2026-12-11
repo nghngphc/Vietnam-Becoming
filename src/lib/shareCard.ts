@@ -116,7 +116,7 @@ export async function drawCard(cv: HTMLCanvasElement, world: World, lang: Lang, 
   const qx = W - m - qrSize, qy = footY + 10 * u, cell = (qrSize - 20 * u) / n;
   c.fillStyle = '#FFFFFF';
   c.beginPath(); c.roundRect(qx, qy, qrSize, qrSize, 14 * u); c.fill();
-  c.fillStyle = '#1C1648';
+  c.fillStyle = '#23085A';
   for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (qr.isDark(r, k)) c.fillRect(qx + 10 * u + k * cell, qy + 10 * u + r * cell, cell + 0.5, cell + 0.5);
 }
 

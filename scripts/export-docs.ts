@@ -29,7 +29,7 @@ for (const w of worlds) {
   s += `\nCaveat shown on screen: _${w.statsNote.en}_\n\n### Stories (screen C)\n\n| Story | Library entry | Pages |\n|---|---|---|\n`;
   for (const st of w.stories) s += `| ${st.title.en} — ${st.body.en} | ${st.projects.join(', ')} | ${st.src.join(', ')} |\n`;
   s += `\n### People and quotations (screen E)\n\n| Person | Role | Quotation (verbatim EN; … = omission) | Page |\n|---|---|---|---|\n`;
-  for (const p of w.people) s += `| ${p.name} | ${p.role.en} | ${p.quote ? `“${p.quote.en}”` : '_No quotation in the report — profile only_'} | ${p.src} |\n`;
+  for (const p of w.people) s += `| ${p.name} | ${p.role.en} | ${p.quote ? `“${p.quote.en}”` : '_No quotation in the report — profile only_'} | ${p.ext ? `DEMO ONLY — external: ${p.ext.pub}, ${p.ext.date}, ${p.ext.url}` : p.src} |\n`;
   s += `\n### Share-card fact\n\n${w.fact.en} — p.${w.factSrc}\n\n### Speculative — NOT from the report\n\n- Imagine if: ${w.imagine.en} ${w.imagineSub.en}\n${w.visions.map((v) => `- 2030 vision: ${v.en}`).join('\n')}\n- Becoming: ${w.becoming.en}\n- Pledge: ${w.pledge.en}\n\n`;
 }
 s += `## Library figures\n\n| Project | Figure | Evidence | Page |\n|---|---|---|---|\n`;
