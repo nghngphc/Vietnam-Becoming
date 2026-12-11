@@ -119,7 +119,7 @@ export const ui = {
   },
   orgName: { en: 'British Council', vi: 'Hội đồng Anh' },
   logoPending: { en: 'official logo pending', vi: 'chờ logo chính thức' },
-  conceptBadge: { en: 'Concept prototype', vi: 'Bản thử nghiệm' },
+  conceptBadge: { en: 'Unofficial concept prototype', vi: 'Bản thử nghiệm · không chính thức' },
 } satisfies Record<string, L>;
 
 export const evidenceNames: Record<string, L> = {
