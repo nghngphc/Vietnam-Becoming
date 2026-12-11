@@ -109,7 +109,7 @@ export async function drawCard(cv: HTMLCanvasElement, world: World, lang: Lang, 
   c.font = `700 ${38 * u}px ${BODY}`;
   c.fillText(ui.orgName[lang], m, footY + footH - 96 * u);
   c.font = `500 ${24 * u}px ${BODY}`;
-  c.fillText(ui.together[lang], m, footY + footH - 44 * u);
+  c.fillText(`${ui.together[lang]} · ${ui.conceptBadge[lang]}`, m, footY + footH - 44 * u);
 
   const qr = qrcode(0, 'M'); qr.addData(url); qr.make();
   const n = qr.getModuleCount();
